@@ -10,7 +10,6 @@ from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
 from googleapiclient.discovery import build
 
-# Configurações Globais
 SCOPES = ['https://www.googleapis.com/auth/gmail.send']
 ARQUIVO_DADOS = 'vagas.csv'
 ARQUIVO_PDF = 'Currículo_Joao_Paulo_Souza.pdf'
@@ -39,11 +38,11 @@ def criar_email(destinatario, empresa, vaga, template):
     message['to'] = destinatario
     message['subject'] = f"Candidatura: {vaga} - João Paulo Souza"
     
-    # Personaliza o texto do template
+    
     corpo = template.format(nome_empresa=empresa, vaga=vaga)
     message.attach(MIMEText(corpo, 'plain'))
 
-    # Anexo do PDF
+    
     if os.path.exists(ARQUIVO_PDF):
         with open(ARQUIVO_PDF, "rb") as f:
             attach = MIMEApplication(f.read(), Name=ARQUIVO_PDF)
@@ -66,11 +65,12 @@ def executar_disparo():
             email = criar_email(linha['email'], linha['nome_empresa'], linha['vaga'], template)
             service.users().messages().send(userId="me", body=email).execute()
             
-            time.sleep(2) # Delay de segurança
+            time.sleep(2) 
             
         print("\n Processo concluído com sucesso!")
     except Exception as e:
-        print(f" Erro crítico: {e}")
+        print(f" Erro: {e}")
 
 if __name__ == '__main__':
+
     executar_disparo()
