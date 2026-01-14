@@ -2,28 +2,19 @@ Prezados(as),
 
 Meu nome é João Paulo Souza dos Santos e sou estudante de Análise e Desenvolvimento de Sistemas na Universidade Católica do Salvador (UCSAL), atualmente no 4º semestre, em busca de uma oportunidade de estágio na área de TI para consolidar meus conhecimentos e crescer profissionalmente.
 ​
-
 Tenho experiência prática com HTML, CSS, JavaScript, C#, .NET, PHP, Java e Git/GitHub, além de atuação com suporte técnico, hardware, software e redes, utilizando ferramentas como GLPI e soluções de Remote Monitoring and Management (RMM). Hoje atuo como Técnico de Informática N1, realizando operação, monitoramento e segurança de sistemas e redes, suporte a usuários e rotinas de backup, o que me deu uma visão sólida de ambiente corporativo e de responsabilidade com disponibilidade e integridade de dados.
 ​
-
 Busco uma oportunidade de estágio em um ambiente inovador e colaborativo, onde eu possa aplicar meus conhecimentos em desenvolvimento backend e infraestrutura, aprender com profissionais experientes e contribuir de forma proativa com as demandas do time. Sou apaixonado por tecnologia, motivado por desafios e tenho forte foco em comunicação, criatividade e proatividade, qualidades que coloco em prática no dia a dia para apoiar o time e melhorar processos.
 ​
-
 Você está recebendo esta mensagem através de um disparador desenvolvido em Python por mim, demonstrando que já utilizo na prática soluções próprias para automatizar processos e otimizar minha rotina profissional.
 ​
-
 Coloco-me à disposição para participar de um processo seletivo, testes técnicos ou entrevistas, e ficarei muito feliz em conversar sobre como posso agregar valor à equipe. Em anexo, envio meu currículo atualizado e, abaixo, seguem meus contatos:
 ​
-
 E-mail: jpssantos999@gmail.com
-
 Telefone/WhatsApp: (71) 9200-17155
-
 LinkedIn: www.linkedin.com/in/joaopaulo-souza9
-
 GitHub: https://github.com/jotapss
 ​
-
 Agradeço desde já pela atenção e pela oportunidade de análise do meu perfil.
 
 Atenciosamente,
