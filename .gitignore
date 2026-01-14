@@ -1,0 +1,12 @@
+# Credenciais do Google
+credentials.json
+token.json
+
+# Dados sensíveis
+vagas.csv
+*.pdf
+
+# Python
+__pycache__/
+venv/
+.env
